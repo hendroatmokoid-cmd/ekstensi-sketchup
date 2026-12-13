@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+  <defs>
+    <linearGradient id="bgP" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#64748b"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+    <linearGradient id="woodP" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#92400e"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bgP)"/>
+  <!-- Isometric SketchUp Studio Grid -->
+  <g stroke="#cbd5e1" stroke-width="1">
+    <line x1="0" y1="440" x2="960" y2="210"/>
+    <line x1="0" y1="500" x2="960" y2="270"/>
+    <line x1="120" y1="540" x2="960" y2="338"/>
+    <line x1="0" y1="240" x2="960" y2="470"/>
+    <line x1="0" y1="300" x2="960" y2="530"/>
+    <line x1="140" y1="190" x2="960" y2="386"/>
+  </g>
+  <!-- Red / Green / Blue SketchUp Axes -->
+  <line x1="480" y1="365" x2="880" y2="265" stroke="#ef4444" stroke-width="2" opacity="0.65"/>
+  <line x1="480" y1="365" x2="100" y2="268" stroke="#22c55e" stroke-width="2" opacity="0.65"/>
+  <line x1="480" y1="365" x2="480" y2="40" stroke="#3b82f6" stroke-width="2" opacity="0.65"/>
+
+  <!-- 1. Extruded L-Shaped Classical Crown Cornice Molding (Top-Left) -->
+  <g stroke="#1e293b" stroke-width="2">
+    <polygon points="105,175 340,118 475,152 240,210" fill="#ffffff"/>
+    <polygon points="105,175 240,210 240,248 105,213" fill="#e2e8f0"/>
+    <polygon points="122,202 240,232 240,262 122,232" fill="#cbd5e1"/>
+    <polygon points="240,210 475,152 475,190 240,248" fill="#f1f5f9"/>
+    <polygon points="240,232 458,178 458,208 240,262" fill="#cbd5e1"/>
+  </g>
+
+  <!-- 2. Extruded Structural Steel I-Beam (Center) -->
+  <g stroke="#0f172a" stroke-width="2">
+    <!-- Top Flange -->
+    <polygon points="285,330 635,238 690,254 340,346" fill="#94a3b8"/>
+    <polygon points="285,330 340,346 340,362 285,346" fill="#475569"/>
+    <!-- Web -->
+    <polygon points="306,352 656,260 656,315 306,407" fill="url(#steel)"/>
+    <!-- Bottom Flange -->
+    <polygon points="285,402 635,310 690,326 340,418" fill="#64748b"/>
+    <polygon points="285,402 340,418 340,434 285,418" fill="#334155"/>
+    <polygon points="340,418 690,326 690,342 340,434" fill="#1e293b"/>
+    <!-- Highlighted 2D Cross-Section Profile Face (Cyan) -->
+    <polygon points="285,330 340,346 340,362 320,356 320,400 340,406 340,422 285,406 285,390 305,396 305,352 285,346" fill="#0ea5e9" stroke="#0369a1" stroke-width="2.4"/>
+  </g>
+
+  <!-- 3. Extruded Curved Wooden Handrail Profile (Right) -->
+  <g stroke="#451a03" stroke-width="2">
+    <path d="M560,165 Q710,125 845,205 L845,238 Q710,158 560,198 Z" fill="url(#woodP)"/>
+    <path d="M560,165 Q710,125 845,205 L815,218 Q700,152 542,184 Z" fill="#f59e0b"/>
+    <ellipse cx="830" cy="222" rx="18" ry="22" fill="#78350f" stroke="#451a03" stroke-width="2.2"/>
+  </g>
+
+  <!-- 4. Extruded Concrete Road Curb Profile (Bottom-Right) -->
+  <g stroke="#1e293b" stroke-width="2">
+    <polygon points="520,455 815,375 865,392 570,472" fill="#cbd5e1"/>
+    <polygon points="570,472 865,392 865,432 570,512" fill="#94a3b8"/>
+    <polygon points="520,455 570,472 570,512 520,495" fill="#64748b"/>
+  </g>
+</svg>
